@@ -1,5 +1,5 @@
 ***
-# Contact:
+# Contact
 
 metadata@ualberta.ca
 
