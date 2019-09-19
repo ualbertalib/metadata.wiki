@@ -1,4 +1,4 @@
-***
+
 # Contact
 
 metadata@ualberta.ca
@@ -9,4 +9,3 @@ metadata@ualberta.ca
 * Danoosh Davoodi, Metadata Specialist
 * Mariana Paredes-Olea, Metadata Specialist
 
-***
