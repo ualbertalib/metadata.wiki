@@ -1,5 +1,6 @@
-### University of Alberta Libraries
+### ERA A+V Documentation
 ***
+
 Welcome to the metadata wiki!
 
 ***
