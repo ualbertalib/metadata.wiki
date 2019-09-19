@@ -1,3 +1,3 @@
 
 
-Welcome to the UAL Metadata wiki!
+Welcome to the University of Alberta Libraries' Metadata wiki!
